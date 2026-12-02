@@ -11,7 +11,7 @@
   "webUse": true,
   "attribution": false,
   "shareAlike": false,
-  "notes": "美绩点阵体明朝（MisekiBitmap，店面 mjdztmc）。上游 ItMarki/MisekiBitmap@64b102c fonts/MisekiBitmapMincho.ttf；许可原文：同 commit LICENSE（OFL-1.1，Copyright (c) 2023-2024 Mark Li），LICENSE 为该文件原样字节。2026-10-28 Foundry 核对、白泽复核（字名、cmap 15622 与 cn.windfonts.com 现网一致）；更正此前误记的上游 ItMarki/jyunsaikaai（芫茜雅楷）。",
+  "notes": "美绩点阵体明朝（MisekiBitmap，店面 mjdztmc）。上游 ItMarki/MisekiBitmap@64b102c fonts/MisekiBitmapMincho.ttf；许可原文：同 commit LICENSE（OFL-1.1，Copyright (c) 2023-2024 Mark Li），LICENSE 为该文件原样字节。2026-10-28 Foundry 核对、白泽复核（字名、cmap 15622 与 cn.windfonts.com 线上一致）；更正此前误记的上游 ItMarki/jyunsaikaai（芫茜雅楷）。",
   "verified": true,
   "verifiedAt": "2026-10-28",
   "verifiedBy": "上游仓原文",

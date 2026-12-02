@@ -122,6 +122,6 @@ OPPO Sans 协议（Copyright 2024 Guangdong OPPO）允许不修改地嵌入，�
 | `Hymc` | 华英明朝（传承体 Classic） | IPA Font License v1.0 | HuayingMincho（全文随仓） |
 | `Syma` `Symb` | 上元明朝 A/B | GlyphWiki 协议 | LanternMing（README 授权节声明遵循 GlyphWiki 页面，与花园明朝同款） |
 
-IPA 许可要点：允许嵌入、再分发与衍生（衍生须更名），分发必须附条款全文——本仓 `Hymc/LICENSE` 即条款原文。上元明朝 A/B 没有独立许可文件，协议原文在 GlyphWiki 站点，`LICENSE` 存声明与出处链接。
+IPA 许可要点：允许嵌入、再分发与衍生（衍生须更名），分发必须附条款全文，本仓 `Hymc/LICENSE` 即条款原文。上元明朝 A/B 没有独立许可文件，协议原文在 GlyphWiki 站点，`LICENSE` 存声明与出处链接。
 
 

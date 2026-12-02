@@ -1,4 +1,4 @@
-03スマートフォントUI — FLOP DESIGN license notes (2026-09-27 Foundry C4)
+03スマートフォントUI: FLOP DESIGN license notes (2026-09-27 Foundry C4)
 
 Primary license: IPA Font License Agreement v1.0 (see LICENSE).
 NOT SIL OFL.
@@ -11,5 +11,5 @@ FLOP DESIGN additional terms (from SmartFontUI.zip ReadMe / LXGW quote):
 - Modify+redistribute / program embed / place on online server / webfont upload: IPA restrictions apply; FLOP further states APP/game built-in and webfont server upload are NOT permitted without purchasing the Japanese Webfont Kit (or contacting FLOP).
 - Hiragana/Katakana (/1-byte alnum) design copyright belongs to FLOP DESIGN; embedding into paid programs that allow public sale/redistribution/extraction is prohibited.
 
-This wave: lineage-stub only — no Regular.otf/ttf parked in fonts-packages.
+This wave: lineage-stub only (no Regular.otf/ttf parked in fonts-packages).
 CDN STOPPED. Do not upload webfont.
