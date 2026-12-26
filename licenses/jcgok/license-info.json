@@ -1,0 +1,22 @@
+{
+  "normalizedName": "jcgok",
+  "type": "免费商用",
+  "licenseName": "SIL Open Font License 1.1",
+  "spdx": "OFL-1.1",
+  "licenseUrl": "https://github.com/gradetwo/jiuchenggong/blob/main/LICENSE",
+  "licenseFile": "licenses/jcgok/LICENSE",
+  "commercial": true,
+  "modification": true,
+  "distribution": true,
+  "embedding": true,
+  "webUse": true,
+  "attribution": true,
+  "shareAlike": true,
+  "purchaseUrl": null,
+  "price": null,
+  "notes": "Source: https://github.com/gradetwo/jiuchenggong",
+  "verified": true,
+  "verifiedAt": "2026-12-26",
+  "verifiedBy": "publish-font.mjs",
+  "source": "https://github.com/gradetwo/jiuchenggong"
+}
