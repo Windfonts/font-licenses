@@ -1,0 +1,22 @@
+{
+  "normalizedName": "lfqk",
+  "type": "免费商用",
+  "licenseName": "ARPHIC PUBLIC LICENSE 1999",
+  "spdx": null,
+  "licenseUrl": "https://github.com/gradetwo/lingfei/blob/main/LICENSE",
+  "licenseFile": "licenses/lfqk/LICENSE",
+  "commercial": true,
+  "modification": true,
+  "distribution": true,
+  "embedding": true,
+  "webUse": true,
+  "attribution": true,
+  "shareAlike": false,
+  "purchaseUrl": null,
+  "price": null,
+  "notes": "Source: https://github.com/gradetwo/lingfei",
+  "verified": true,
+  "verifiedAt": "2026-12-26",
+  "verifiedBy": "publish-font.mjs",
+  "source": "https://github.com/gradetwo/lingfei"
+}
