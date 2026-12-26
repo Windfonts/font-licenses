@@ -1,0 +1,22 @@
+{
+  "normalizedName": "jgbt",
+  "type": "免费商用",
+  "licenseName": "SIL Open Font License 1.1",
+  "spdx": "OFL-1.1",
+  "licenseUrl": "https://scripts.sil.org/OFL",
+  "licenseFile": "licenses/jgbt/LICENSE",
+  "commercial": true,
+  "modification": true,
+  "distribution": true,
+  "embedding": true,
+  "webUse": true,
+  "attribution": true,
+  "shareAlike": true,
+  "purchaseUrl": null,
+  "price": null,
+  "notes": "Source: https://github.com/conveybarn-dot/jinfonts",
+  "verified": true,
+  "verifiedAt": "2026-12-26",
+  "verifiedBy": "publish-font.mjs",
+  "source": "https://github.com/conveybarn-dot/jinfonts"
+}
